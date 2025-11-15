@@ -1,0 +1,8 @@
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\obj\Debug\Proj. Acessos.csproj.AssemblyReference.cache
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\obj\Debug\Proj. Acessos.csproj.CoreCompileInputs.cache
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\bin\Debug\Proj.Acessos.exe.config
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\bin\Debug\Proj.Acessos.exe
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\bin\Debug\Proj.Acessos.pdb
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\obj\Debug\Proj.Acessos.exe
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\obj\Debug\Proj.Acessos.pdb
+C:\Users\alexa\source\repos\Proj. Acessos\Proj. Acessos\obj\Debug\Proj.Acessos.exe.config
